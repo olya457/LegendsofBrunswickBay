@@ -1,4 +1,4 @@
-package com.legendsofbrunswickbay
+package com.legends.of.brunswick.bay
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.legendsofbrunswickbay
+package com.legends.of.brunswick.bay
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

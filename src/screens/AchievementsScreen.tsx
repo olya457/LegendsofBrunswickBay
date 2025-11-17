@@ -335,7 +335,7 @@ const styles = StyleSheet.create({
   header: {
     height: 88,
     paddingTop: 44,
-    backgroundColor: '#D46B21',
+    backgroundColor: '#1A2C38',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -354,7 +354,7 @@ const styles = StyleSheet.create({
   card: {
     width: '100%',
     borderRadius: 22,
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     paddingHorizontal: 18,
     paddingVertical: 18,
     overflow: 'hidden',

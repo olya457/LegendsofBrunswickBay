@@ -1,4 +1,4 @@
-package com.legends.of.brunswick.bay
+package com.emotionalstakebay
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -577,7 +577,7 @@ const styles = StyleSheet.create({
   header: {
     height: 88,
     paddingTop: 44,
-    backgroundColor: '#D46B21',
+    backgroundColor: '#1A2C38',
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 16,
@@ -614,7 +614,7 @@ const styles = StyleSheet.create({
   card: {
     width: '100%',
     borderRadius: 20,
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     paddingHorizontal: 18,
     paddingTop: 16,
     paddingBottom: 18,
@@ -629,7 +629,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#C44536',
+    backgroundColor: '#412b1cff',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -708,16 +708,16 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   answerSelected: {
-    backgroundColor: '#F97316',
-    borderColor: '#F97316',
+    backgroundColor: '#d98115ff',
+    borderColor: '#d98115ff',
   },
   answerCorrect: {
     backgroundColor: '#15803D',
     borderColor: '#15803D',
   },
   answerWrong: {
-    backgroundColor: '#B91C1C',
-    borderColor: '#B91C1C',
+    backgroundColor: '#582626ff',
+    borderColor: '#582626ff',
   },
   answerText: {
     color: '#FFFFFF',
@@ -728,7 +728,7 @@ const styles = StyleSheet.create({
   mainButton: {
     marginTop: 4,
     borderRadius: 20,
-    backgroundColor: '#D91E07',
+    backgroundColor: '#582626ff',
     paddingVertical: 10,
     alignItems: 'center',
   },

@@ -146,7 +146,7 @@ const styles = StyleSheet.create({
     height: 44,
     borderRadius: 22,
 
-    backgroundColor: '#D64520',
+    backgroundColor: '#d98115ff',
     paddingHorizontal: 14,
 
     ...Platform.select({

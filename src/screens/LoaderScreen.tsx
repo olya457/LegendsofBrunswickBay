@@ -53,15 +53,15 @@ const LOADER_HTML = `
   }
 
   .swing div:nth-of-type(5) {
-    background: linear-gradient(to right, #9c4543 0%, #bb4034 100%);
+    background: linear-gradient(to right, #614b14ff 0%, #4b431cff 100%);
   }
 
   .swing div:nth-of-type(6) {
-    background: linear-gradient(to right, #c33f31 0%, #d83b27 100%);
+    background: linear-gradient(to right, #c8b251ff 0%, #acb417ff 100%);
   }
 
   .swing div:nth-of-type(7) {
-    background: linear-gradient(to right, #da3b26 0%, #db412c 100%);
+    background: linear-gradient(to right, #c4eb16ff 0%, #a1be2cff 100%);
   }
 
   .shadow {
@@ -231,6 +231,7 @@ const styles = StyleSheet.create({
   logo: {
     width: 300,
     height: 250,
+    borderRadius: 60, 
   },
   webview: {
     width: '80%', 

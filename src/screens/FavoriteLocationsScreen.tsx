@@ -243,7 +243,7 @@ const styles = StyleSheet.create({
   header: {
     height: 88,
     paddingTop: 44,
-    backgroundColor: '#D46B21',
+    backgroundColor: '#1A2C38',
     alignItems: 'center',
     justifyContent: 'center',
     zIndex: 2,
@@ -268,7 +268,7 @@ const styles = StyleSheet.create({
     paddingBottom: 52,
   },
   card: {
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     borderRadius: 18,
     padding: 10,
     marginBottom: 14,
@@ -310,7 +310,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#C44536',
+    backgroundColor: '#d98115ff',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 6,
@@ -322,7 +322,7 @@ const styles = StyleSheet.create({
   },
   openButton: {
     flex: 1,
-    backgroundColor: '#D91E07',
+    backgroundColor: '#9a5950ff',
     borderRadius: 18,
     paddingVertical: 6,
     alignItems: 'center',
@@ -343,7 +343,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   emptyCard: {
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     borderRadius: 18,
     paddingVertical: 16,
     paddingHorizontal: 20,

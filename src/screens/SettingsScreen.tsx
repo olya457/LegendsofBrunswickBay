@@ -281,7 +281,7 @@ const styles = StyleSheet.create({
   header: {
     height: 88,
     paddingTop: 44,
-    backgroundColor: '#D46B21',
+    backgroundColor: '#1A2C38',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   card: {
     width: '100%',
     borderRadius: 22,
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     paddingHorizontal: 22,
     paddingVertical: 24,
   },
@@ -341,7 +341,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   switchTrackOn: {
-    backgroundColor: '#F97316',
+    backgroundColor: '#1A2C38',
   },
   switchThumb: {
     width: 18,
@@ -369,7 +369,7 @@ const styles = StyleSheet.create({
   modalCard: {
     width: '80%',
     borderRadius: 20,
-    backgroundColor: '#E76F00',
+    backgroundColor: '#1A2C38',
     paddingHorizontal: 20,
     paddingVertical: 20,
   },

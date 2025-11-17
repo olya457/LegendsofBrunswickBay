@@ -299,12 +299,12 @@ export default LocationsListScreen;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#090369ff',
   },
   header: {
     height: 88,
     paddingTop: 44,
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#090369ff',
     alignItems: 'center',
     justifyContent: 'center',
     zIndex: 2,
@@ -329,7 +329,7 @@ const styles = StyleSheet.create({
     paddingBottom: 52,
   },
   card: {
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#090369ff',
     borderRadius: 18,
     padding: 10,
     marginBottom: 14,
@@ -387,16 +387,16 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#d98115ff',
+    backgroundColor: '#ead02dff',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 6,
   },
   iconButtonDisabled: {
-    backgroundColor: '#d98115ff',
+    backgroundColor: '#ead02dff',
   },
   iconButtonActive: {
-    backgroundColor: '#1E293B',
+    backgroundColor: '#6ba3e4ff',
   },
   icon: {
     width: 18,
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
   },
   openButton: {
     flex: 1,
-    backgroundColor: '#9a5950ff',
+    backgroundColor: '#6ba3e4ff',
     borderRadius: 18,
     paddingVertical: 6,
     alignItems: 'center',

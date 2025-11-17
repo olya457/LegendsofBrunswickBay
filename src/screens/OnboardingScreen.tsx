@@ -148,7 +148,7 @@ const styles = StyleSheet.create({
   },
   image: {},
   card: {
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#090369ff',
     borderRadius: 24,
     paddingHorizontal: 24,
     paddingTop: 20,
@@ -192,7 +192,7 @@ const styles = StyleSheet.create({
   button: {
     alignSelf: 'center',
     marginTop: 4,
-    backgroundColor: '#d98115ff',
+    backgroundColor: '#ead02dff',
     paddingHorizontal: 40,
     paddingVertical: 12,
     borderRadius: 20,

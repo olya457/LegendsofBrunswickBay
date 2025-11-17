@@ -1,4 +1,4 @@
-package com.emotionalstakebay
+package com.goldlegendsofharbor
 
 import android.app.Application
 import com.facebook.react.PackageList

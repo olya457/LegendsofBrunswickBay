@@ -381,7 +381,7 @@ const styles = StyleSheet.create({
   },
   segmentWrapper: {
     flexDirection: 'row',
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#58b5f3ff',
     borderRadius: 6,
     overflow: 'hidden',
   },
@@ -392,7 +392,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   segmentTabActive: {
-    backgroundColor: '#412b1cff',
+    backgroundColor: '#2952f6ff',
   },
   segmentText: {
     color: '#F2F2F2',
@@ -409,7 +409,7 @@ const styles = StyleSheet.create({
   },
   card: {
     flexDirection: 'row',
-    backgroundColor: '#1A2C38',
+    backgroundColor: '#090369ff',
     borderRadius: 18,
     overflow: 'hidden',
   },
@@ -442,7 +442,7 @@ const styles = StyleSheet.create({
   primaryButton: {
     flex: 1,
     marginRight: 6,
-    backgroundColor: '#d98115ff',
+    backgroundColor: '#ead02dff',
     borderRadius: 18,
     paddingVertical: 6,
     alignItems: 'center',
@@ -455,7 +455,7 @@ const styles = StyleSheet.create({
   secondaryButton: {
     flex: 1,
     marginHorizontal: 6,
-    backgroundColor: '#d98115ff',
+    backgroundColor: '#ead02dff',
     borderRadius: 18,
     paddingVertical: 6,
     alignItems: 'center',
@@ -468,7 +468,7 @@ const styles = StyleSheet.create({
   openButton: {
     flex: 1,
     marginLeft: 6,
-    backgroundColor: '#9a5950ff',
+    backgroundColor: '#6ba3e4ff',
     borderRadius: 18,
     paddingVertical: 6,
     alignItems: 'center',
@@ -479,7 +479,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   buttonDisabled: {
-    backgroundColor: '#9F7049',
+    backgroundColor: '#6ba3e4ff',
   },
   buttonTextDisabled: {
     color: '#E5E5E5',

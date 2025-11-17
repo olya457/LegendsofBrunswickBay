@@ -53,7 +53,7 @@ const LOADER_HTML = `
   }
 
   .swing div:nth-of-type(5) {
-    background: linear-gradient(to right, #614b14ff 0%, #4b431cff 100%);
+    background: linear-gradient(to right, #eae6daff 0%, #d7cfa9ff 100%);
   }
 
   .swing div:nth-of-type(6) {

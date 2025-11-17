@@ -1,4 +1,4 @@
-package com.emotionalstakebay
+package com.goldlegendsofharbor
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
